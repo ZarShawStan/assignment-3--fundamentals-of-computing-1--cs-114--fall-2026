@@ -6,19 +6,23 @@ public class Diamond {
     int dimensions = input.nextInt();
     if(dimensions % 2 != 0){  
       for(int row = 1; row < dimensions; row+=2){
-        System.out.print(" ");
-      
+        for(int space = 0; space < (dimensions-row)/2 ; space++){
+            System.out.print(" ");
+          }
         for(int starCount = 1; starCount <= row; starCount++){
           System.out.print("*");
         } 
         System.out.println();
       }
 
-      for(int i = dimensions; i > 0; i-=2){
-        System.out.print(" ");
-      
-        for(int j = 1; j <= i; j++){
+      for(int row = dimensions; row > 0; row-=2){
+        for(int space = 0; space < (dimensions-row)/2 ; space++){
+            System.out.print(" ");
+          }
+        for(int starCount = 1; starCount <= row; starCount++){
+          
           System.out.print("*");
+          
         } 
         System.out.println();
       }
