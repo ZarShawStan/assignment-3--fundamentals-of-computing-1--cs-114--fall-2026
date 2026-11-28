@@ -7,6 +7,7 @@ public class Diamond {
     //Odd input star
     if(dimensions % 2 != 0){
       //Top of star
+      
       for(int row = 1; row < dimensions; row+=2){
         for(int space = 0; space < (dimensions-row)/2 ; space++){
             System.out.print(" ");
@@ -33,6 +34,10 @@ public class Diamond {
     //Even input star 
     if(dimensions % 2 == 0){
       //Top of star
+      for(int topStarSpace = 1; topStarSpace < dimensions; topStarSpace++){
+        System.out.print(" ");  
+      }  
+        System.out.print("*");
       for(int row = 1; row < dimensions; row+=2){
         for(int space = 0; space <= (dimensions-row); space++){
             System.out.print(" ");
@@ -48,12 +53,14 @@ public class Diamond {
             System.out.print("  ");
           }
         for(int starCount = 1; starCount <= row; starCount++){
-          
           System.out.print("* ");
-          
         } 
         System.out.println();
       }
+      for(int bottomStarSpace = 1; bottomStarSpace < dimensions; bottomStarSpace++){
+        System.out.print(" ");  
+      }  
+      System.out.print("*");
     }
     input.close();
   }
