@@ -6,6 +6,7 @@ public class Matrix {
         if (size >= 1){
         matrix = new int[size][size];
         System.out.println("The size of your matrix is " + size + " x " + size);
+        System.out.println();
         }     
     }   
         
@@ -13,7 +14,12 @@ public class Matrix {
         
     }
     public void printMatrix(){
-        System.out.println(matrix);
+        for(int row = 0; row < matrix.length; row++){
+            for(int column = 0; column < matrix.length; column++){
+                System.out.print(matrix[row][column] + " ");
+            }
+            System.out.println();
+        }
     }
     public void populateMatrix(){
        // for(int i=0; i < (size*size); i++);
