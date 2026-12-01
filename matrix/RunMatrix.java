@@ -7,9 +7,17 @@ public class RunMatrix {
     System.out.println();
     int size = input.nextInt();
     Matrix matrix = new Matrix(size);
-    System.out.println("printed mtrix with default values: ");
+
+    System.out.println("Printed mtrix with default values: ");
     matrix.printMatrix();
-    input.close();
+    System.out.println();
+    System.out.println("Populating matrix...");
+    matrix.populateMatrix();
+    System.out.println();
+    System.out.println("Printed matrix with populated values: ");
+    matrix.printMatrix();
+
+   
   }
   
 }

@@ -22,7 +22,14 @@ public class Matrix {
         }
     }
     public void populateMatrix(){
-       // for(int i=0; i < (size*size); i++);
+       int startValue = 1;
+        for(int row = 0; row < matrix.length; row++){
+            for(int column = 0; column < matrix.length; column++){
+                matrix[row][column] = startValue++;
+            }
+
+       }
+
 
     }
     public void flipMatrix(){
