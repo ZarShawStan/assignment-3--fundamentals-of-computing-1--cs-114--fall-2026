@@ -49,9 +49,9 @@ public class Matrix {
   public void flipMatrix(){
     for(int row = 0; row < matrix.length; row++){
       for(int column = 0; column < matrix.length/2; column++){
-        if (row != column){
+        /*if (row == column){
           continue;
-        }
+        }*/
         swap(row, column, matrix.length-row-1, matrix.length-column-1);
       }
     }
