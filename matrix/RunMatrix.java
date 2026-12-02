@@ -17,7 +17,13 @@ public class RunMatrix {
     System.out.println("Printed matrix with populated values: ");
     matrix.printMatrix();
 
-   
+    System.out.println();
+    System.out.println("Flipping matrix...");
+    matrix.flipMatrix();
+    System.out.println();
+    System.out.println("Flipped matrix: ");
+    matrix.printMatrix();
+    input.close();
   }
   
 }

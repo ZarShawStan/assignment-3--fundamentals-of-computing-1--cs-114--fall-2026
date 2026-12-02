@@ -19,12 +19,10 @@ public class Diamond {
       //Bottom of star
       for(int row = dimensions; row > 0; row-=2){
         for(int space = 0; space < (dimensions-row)/2; space++){
-            System.out.print(" ");
-          }
+          System.out.print(" ");
+        }
         for(int starCount = 1; starCount <= row; starCount++){
-          
           System.out.print("*");
-          
         } 
         System.out.println();
       }
@@ -36,10 +34,10 @@ public class Diamond {
       for(int topStarSpace = 1; topStarSpace < dimensions; topStarSpace++){
         System.out.print(" ");  
       }  
-        System.out.print("*");
+      System.out.print("*");
       for(int row = 1; row < dimensions; row+=2){
         for(int space = 0; space <= (dimensions-row); space++){
-            System.out.print(" ");
+          System.out.print(" ");
           }
         for(int starCount = 1; starCount <= row-1; starCount++){
           System.out.print("* ");
@@ -49,7 +47,7 @@ public class Diamond {
       //Bottom of star
       for(int row = dimensions; row > 0; row-=2){
         for(int space = 1; space <= (dimensions-row)/2; space++){
-            System.out.print("  ");
+          System.out.print("  ");
           }
         for(int starCount = 1; starCount <= row; starCount++){
           System.out.print("* ");
